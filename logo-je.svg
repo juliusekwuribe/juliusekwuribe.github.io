@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+<title id="title">Julius Ekwuribe JE monogram</title><desc id="desc">Ivory and terracotta JE monogram on a black background with the name Julius Ekwuribe.</desc>
+<rect width="900" height="360" fill="#080808"/>
+<text x="118" y="205" font-family="Georgia,serif" font-size="230" font-weight="bold" fill="#f4f0e7">J</text>
+<text x="285" y="205" font-family="Georgia,serif" font-size="220" font-weight="bold" fill="#c45a32">E</text>
+<path d="M140 175 Q320 12 490 100" fill="none" stroke="#c45a32" stroke-width="12"/>
+<text x="450" y="285" text-anchor="middle" font-family="Georgia,serif" font-size="43" letter-spacing="12" fill="#f4f0e7">JULIUS EKWURIBE</text>
+<path d="M330 316 H570" stroke="#c45a32" stroke-width="4"/>
+</svg>
